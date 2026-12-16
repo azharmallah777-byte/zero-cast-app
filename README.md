@@ -7,9 +7,9 @@ Zero Cast is a local device-to-device sharing and screen-casting app for Android
 ## Get Zero Cast
 
 - **Android APK and Windows app:** Use the official website download section: https://www.getzerocast.site/#download
-- **Android Early Access:** Apply/join the Zero Cast early-access test through Google Play: https://play.google.com/store/apps/details?id=com.buildscalestudio.zerocast
+- **Android Early Access:** Apply for the Zero Cast closed test through the official campaign: https://getzerocast.site/closed-testing
 
-The Google Play link is for the early-access testing campaign and tester enrollment. The official Android APK and Windows package are provided through the website download section.
+The closed-testing campaign explains how to apply for early access and join the tester program. The official Android APK and Windows package are provided through the website download section.
 
 ## What you can do
 
