@@ -6,8 +6,10 @@ Zero Cast is a local device-to-device sharing and screen-casting app for Android
 
 ## Get Zero Cast
 
-- **Android:** Find **Zero Cast** on Google Play: https://play.google.com/store/apps/details?id=com.buildscalestudio.zerocast
-- **Windows:** Download the Windows build from https://www.getzerocast.site
+- **Android APK and Windows app:** Use the official website download section: https://www.getzerocast.site/#download
+- **Android Early Access:** Apply/join the Zero Cast early-access test through Google Play: https://play.google.com/store/apps/details?id=com.buildscalestudio.zerocast
+
+The Google Play link is for the early-access testing campaign and tester enrollment. The official Android APK and Windows package are provided through the website download section.
 
 ## What you can do
 
@@ -21,7 +23,7 @@ Zero Cast is a local device-to-device sharing and screen-casting app for Android
 
 ## Quick start
 
-1. Install Zero Cast on the Android or Windows devices you own or are authorized to use.
+1. Install Zero Cast from the official website on the Android or Windows devices you own or are authorized to use.
 2. Put the devices on the same Wi-Fi network. For best results, avoid guest networks that block device-to-device traffic.
 3. Open Zero Cast on both devices.
 4. Use **Discovery** to find a nearby device, or use **Receive** to create a QR code for pairing.
